@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700128940600",
+    "project_id": "bmi-tracer",
+    "storage_bucket": "bmi-tracer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700128940600:android:2338aeb400526f22b10ccd",
+        "android_client_info": {
+          "package_name": "com.example.bmi_calculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC5EUgSqXut5g1U2IbhbdXdcRE-7pPGY8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
